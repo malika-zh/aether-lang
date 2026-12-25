@@ -1,0 +1,17 @@
+// Равномерное движение: считаем координату по шагам времени
+let x = 0 m;
+let v = 15 m / 1 s;
+let dt = 1 s;
+let t = 0 s;
+
+while (t < 3 s) {
+    x = x + v * dt;
+    t = t + dt;
+    print x;
+}
+
+if (x >= 45 m) {
+    print 1;
+} else {
+    print 0;
+}

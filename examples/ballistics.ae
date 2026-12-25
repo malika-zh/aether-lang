@@ -1,0 +1,22 @@
+// Численная симуляция свободного падения (шаг Эйлера) + рекурсивный факториал
+fn factorial(n) {
+    if (n <= 1) {
+        return 1;
+    }
+    return n * factorial(n - 1);
+}
+
+print factorial(5);
+
+let y = 100 m;
+let v = 0 m / 1 s;
+let dv = 9.81 m / 1 s;
+let dt = 1 s;
+let t = 0 s;
+
+while (y > 0 m) {
+    print y;
+    v = v + dv;
+    y = y - v * dt;
+    t = t + dt;
+}
